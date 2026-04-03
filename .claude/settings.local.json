@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet build:*)",
+      "Bash(npx @angular/cli@17 new print-builder-ui --style=scss --routing=true --standalone=true --skip-tests=true --skip-git=true)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npx tailwindcss@3 init -p)",
+      "Bash(npm ls:*)",
+      "Bash(npx ng:*)",
+      "Bash(grep -n '\\\\$index' src/app/editor/elements/element-wrapper.component.ts)",
+      "Bash(curl -s http://localhost:4200)",
+      "WebFetch(domain:demo.sioniq.ai)",
+      "Bash(where ngrok:*)",
+      "Bash(npm list:*)",
+      "Bash(winget list:*)",
+      "Bash(choco list:*)",
+      "Bash(curl -s http://localhost:5004/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5004/)",
+      "Bash(rm -rf \"D:/workfile/2026/March/31-03-2026/print builder/server/PrintBuilder.Api/wwwroot/\"*)",
+      "Bash(cp -r \"D:/workfile/2026/March/31-03-2026/print builder/client/print-builder-ui/dist/print-builder-ui/browser/\"* \"D:/workfile/2026/March/31-03-2026/print builder/server/PrintBuilder.Api/wwwroot/\")",
+      "Bash(npm uninstall:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:4200/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:4200/editor)"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+import{M as o,za as i}from"./chunk-3XK3NKK3.js";var n=(()=>{class t{constructor(){this.message=i("")}show(s,e=2e3){this.message.set(s),setTimeout(()=>this.message.set(""),e)}static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275prov=o({token:t,factory:t.\u0275fac,providedIn:"root"})}}return t})();export{n as a};
